@@ -1,5 +1,3 @@
-### A few words about what's going on.
-
 **The purpose.**
 I currently learn C# as my first serious programming skill. During my past  there were cases where I found myself stuck with certain exercises having no idea of how to solve them and I spent hours with google trying to find similar tasks and their solutions. I thought that it would be helpful to have single place with solutions and their explanations for every exercise in my textbook. When I start to learn C#, that experience led me to an idea to create such a place for people who have troubles during learning the same as I had. And even if that wouldn’t help anyone, it is still a good idea to track your own learning progress.
  
